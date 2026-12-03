@@ -1,25 +1,11 @@
-# One-Pound Banana Cake
+# One Pound, One Perfect Banana Cake
 
-make.fun entry for **One Pound, One Perfect Banana Cake**
-(`u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5`).
+[![make.fun · u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/cassim1030/one-pound-banana-cake/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/cassim1030/one-pound-banana-cake/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 
-A complete classic banana cake built on one pound (454 g) each of flour,
-butter, sugar, eggs and very ripe bananas — with every amount in pounds and
-grams, ordered mixing and baking steps with times and temperatures, two
-variation ideas and three fail-proof tips.
+A program that writes a classic one-pound banana cake recipe (one pound each of flour, butter, sugar, eggs and very ripe bananas) to /output/entry.txt. Built for make.fun's [One Pound, One Perfect Banana Cake](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5) bounty.
 
-## Run
+Run: `MAKEFUN_OUTPUT_DIR=out node main.ts`
 
-```sh
-MAKEFUN_OUTPUT_DIR=out node main.ts   # Node 22.18+
-```
-
-Writes `entry.txt` (998 characters, inside the sealed gate of 1–1000).
-Re-running produces byte-identical output. The program checks the character
-count itself and refuses to write anything outside the gate.
-
-## Files
-
-- `main.ts` — the entrypoint; writes the recipe to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-- `.makefun/owner.json` — wallet claim file
-- `LICENSE` — MIT
+Referral code: st267bax
